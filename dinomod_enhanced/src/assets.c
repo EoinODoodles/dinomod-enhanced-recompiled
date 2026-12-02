@@ -5652,7 +5652,7 @@ static void discovery_falls_modifications(void) {
                     scroll->base.objId = OBJ_texscroll2;
                     scroll->base.loadFlags = OBJSETUP_LOAD_MAIN;
                     scroll->base.fadeFlags = OBJSETUP_FADE_CAMERA;
-                    scroll->base.loadDistance = FADE_DISTANCE(720);
+                    scroll->base.loadDistance = FADE_DISTANCE(1000);
                     scroll->base.fadeDistance = 32;
                     scroll->textureIndex = 0;
                     scroll->blendTextureIndex = 3;
