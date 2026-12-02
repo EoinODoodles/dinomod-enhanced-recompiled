@@ -243,7 +243,7 @@ curves:
   # Start the turbine during the sequence
   - { type: 0, delay: 0, params: 484 } # SETTIME @ 454
   - { type: 13, delay: 0, params: 0xB000 } # ENVFX (SET_BIT) (BIT_19)
-  - { type: 127, delay: 0, params: 0x19 } # PARAM
+  - { type: 127, delay: 0, params: 0x977 } # PARAM
 
   # Enable objectGroup 24 (Widescreen HitAnimators)
   - { type: 11, delay: 0, params: 1 } # CODE

@@ -568,6 +568,7 @@ static void ch_df_shrine(void) {
     mainSetBits(BIT_DF_Played_Seq_0167_Arrival_So_This_Is_Discovery_Falls, 1);
     mainSetBits(BIT_DF_Played_Seq_0168_Krystal_Meets_HighTop_Archaeologist, 1);
     mainSetBits(BIT_DF_Cradle_Powered, 1);
+    mainSetBits(DINOMOD_BIT_977_DF_Turbine_Powered, 1);
     mainSetBits(BIT_DF_Toxic_Cave_Destroy_Gas_Vent, 1);
     mainSetBits(BIT_DF_Toxic_Cave_Destroyed_Gas_Vent, 1);
     mainSetBits(BIT_DF_Played_Seq_003E_Mole_Cave_SharpClaw_Hides, 1);
