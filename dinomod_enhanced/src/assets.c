@@ -825,6 +825,54 @@ static void walled_city_modifications(void) {
             }
         }
 
+        //Add TriggerCylinders to the upper climb spots, bringing the camera closer
+        //(so the camera doesn't get caught awkwardly under the nearby wooden platform)
+        {
+            //Moon Side
+            {
+                Trigger_Setup cylinder = {
+                    .base = {
+                        .objId = OBJ_TriggerCylinder,
+                        .loadFlags = OBJSETUP_LOAD_IN_MAP_OBJGROUP,
+                        .fadeFlags = OBJSETUP_FADE_CAMERA,
+                        .mapObjGroup = WC_OBJGROUP_Jungle_Door_Area,
+                        .fadeDistance = FADE_DISTANCE(160),
+                    },
+                    COORDS_SETUP(1600, -728, -3715),
+                    .sizeX = 22,
+                    .sizeY = 93 * 2,
+                    .sizeZ = 0x10,
+                    .conditionBitFlagIDs[0] = NO_GAMEBIT,
+                    .bitFlagID = NO_GAMEBIT
+                };
+                ENTER_GAMEBIT(DINOMOD_BIT_96C_CamClimb_Closer, TRUE, &cylinder, 0); //Use closer CamClimb
+                EXIT_GAMEBIT(DINOMOD_BIT_96C_CamClimb_Closer, FALSE, &cylinder, 1); //Use regular CamClimb
+                reasset_map_objects_set(walledCity, reasset_auto_id(dinomodNs), &cylinder, sizeof(cylinder));
+            }
+
+            //Sun Side
+            {
+                Trigger_Setup cylinder = {
+                    .base = {
+                        .objId = OBJ_TriggerCylinder,
+                        .loadFlags = OBJSETUP_LOAD_IN_MAP_OBJGROUP,
+                        .fadeFlags = OBJSETUP_FADE_CAMERA,
+                        .mapObjGroup = WC_OBJGROUP_Jungle_Door_Area,
+                        .fadeDistance = FADE_DISTANCE(160),
+                    },
+                    COORDS_SETUP(320, -728, -3715),
+                    .sizeX = 22,
+                    .sizeY = 93 * 2,
+                    .sizeZ = 0x10,
+                    .conditionBitFlagIDs[0] = NO_GAMEBIT,
+                    .bitFlagID = NO_GAMEBIT
+                };
+                ENTER_GAMEBIT(DINOMOD_BIT_96C_CamClimb_Closer, TRUE, &cylinder, 0); //Use closer CamClimb
+                EXIT_GAMEBIT(DINOMOD_BIT_96C_CamClimb_Closer, FALSE, &cylinder, 1); //Use regular CamClimb
+                reasset_map_objects_set(walledCity, reasset_auto_id(dinomodNs), &cylinder, sizeof(cylinder));
+            }
+        }
+
         //Add door HitAnimators
         {
             #define ANIMATORID_LATCH_W 1
