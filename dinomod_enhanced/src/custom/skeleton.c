@@ -402,7 +402,11 @@ static void skeletonScaleHead(ModelInstance* modelInst, Model* model, Object* ob
         case OBJ_SB_Cloudrunner:
         case OBJ_SB_CloudrunnerA:
         case OBJ_SB_AnimCR:
+        case OBJ_WMthorntailanim_: //NOTE: this is actually a CloudRunner! (Randorn's intro)
             modelJointIDs[0] = 14;
+            break;
+        case OBJ_WMthorntailanim: //NOTE: this is the ThornTail in Randorn's intro
+            modelJointIDs[0] = 6;
             break;
         case OBJ_Mammoth:
         case OBJ_NWmammothhelp:
