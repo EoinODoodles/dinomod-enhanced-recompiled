@@ -474,6 +474,7 @@ static void skeletonScaleHead(ModelInstance* modelInst, Model* model, Object* ob
             modelJointIDs[0] = 19;
             break;
         case OBJ_mushroomAnim:
+        case OBJ_SHmushroomanim:
         case OBJ_SHbluemushroom:
         case OBJ_SHkillermushroo:
         case OBJ_SPRedMushroom:
