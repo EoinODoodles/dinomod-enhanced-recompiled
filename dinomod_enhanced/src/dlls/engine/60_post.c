@@ -107,6 +107,10 @@ RECOMP_PATCH void dll_60_draw(Gfx **gdl, Mtx **mtxs, Vertex **vtxs) {
             bss_10 = 200.0f;
         }
         
+        //@recomp: tweak logo position
+        #define LOGO_OFFSET_X -2
+        #define LOGO_OFFSET_Y -7
+
         if (data_0 > 3) {
             if (bss_10 <= 100.0f) {
                 var5 = 1.0f - ((100.0f - bss_10) / 100.0f);
@@ -121,7 +125,7 @@ RECOMP_PATCH void dll_60_draw(Gfx **gdl, Mtx **mtxs, Vertex **vtxs) {
             }
             
             //@recomp: reposition logo
-            rcpScreenFullWrite(gdl, dTexN64LogoShadow, 0x2B, 0xBE, 0, 0, (s16)(255.0f * var5), SCREEN_WRITE_TRANSLUCENT);
+            rcpScreenFullWrite(gdl, dTexN64LogoShadow, LOGO_OFFSET_X + 43, LOGO_OFFSET_Y + 190, 0, 0, (s16)(255.0f * var5), SCREEN_WRITE_TRANSLUCENT);
         }
 
         if (data_0 >= 2) {
@@ -138,7 +142,7 @@ RECOMP_PATCH void dll_60_draw(Gfx **gdl, Mtx **mtxs, Vertex **vtxs) {
             }
 
             //@recomp: reposition logo
-            rcpScreenFullWrite(gdl, dTexN64Logo, 0x2B, 0xBE, 0, 0, (u32)(255.0f * var5) & 0xFF, SCREEN_WRITE_TRANSLUCENT);
+            rcpScreenFullWrite(gdl, dTexN64Logo, LOGO_OFFSET_X + 43, LOGO_OFFSET_X + 190, 0, 0, (u32)(255.0f * var5) & 0xFF, SCREEN_WRITE_TRANSLUCENT);
         }
     }
 

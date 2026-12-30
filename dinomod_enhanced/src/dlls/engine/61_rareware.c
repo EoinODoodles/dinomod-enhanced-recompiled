@@ -170,6 +170,10 @@ RECOMP_PATCH void rareware_draw(Gfx **gdl, Mtx **mtxs, Vertex **vtxs) {
     f32 A;
     s32 pad;
 
+    //@recomp: tweak Rare logo position
+    #define RARE_OFFSET_X -2
+    #define RARE_OFFSET_Y -6
+
     //Stop drawing near the end of the screen's fade-out
     if (sCutToNextScreen && sFadeOutTimer < 11) {
         return;
@@ -212,8 +216,8 @@ RECOMP_PATCH void rareware_draw(Gfx **gdl, Mtx **mtxs, Vertex **vtxs) {
         }
 
         //@recomp: reposition logo
-        rcpScreenFullWrite(gdl, sTexRareLogoGlow, 42, 175, 0, 0, (s16)(255.0f * A), SCREEN_WRITE_TRANSLUCENT);
-        rcpScreenFullWrite(gdl, sTexRarewareGlow, 130, 208, 0, 0, (s16)(255.0f * A), SCREEN_WRITE_TRANSLUCENT);
+        rcpScreenFullWrite(gdl, sTexRareLogoGlow, RARE_OFFSET_X + 42,  RARE_OFFSET_Y + 175, 0, 0, (s16)(255.0f * A), SCREEN_WRITE_TRANSLUCENT);
+        rcpScreenFullWrite(gdl, sTexRarewareGlow, RARE_OFFSET_X + 130, RARE_OFFSET_Y + 208, 0, 0, (s16)(255.0f * A), SCREEN_WRITE_TRANSLUCENT);
     }
 
     //Draw Rare logo and Rareware text (fade in, hold for a while, then fade out)
@@ -233,7 +237,7 @@ RECOMP_PATCH void rareware_draw(Gfx **gdl, Mtx **mtxs, Vertex **vtxs) {
         }
 
         //@recomp: reposition logo
-        rcpScreenFullWrite(gdl, sTexRareLogo, 42, 175, 0, 0, (u8)(255.0f * A), SCREEN_WRITE_TRANSLUCENT);
-        rcpScreenFullWrite(gdl, sTexRareware, 130, 208, 0, 0, (u8)(255.0f * A), SCREEN_WRITE_TRANSLUCENT);
+        rcpScreenFullWrite(gdl, sTexRareLogo, RARE_OFFSET_X + 42,  RARE_OFFSET_Y + 175, 0, 0, (u8)(255.0f * A), SCREEN_WRITE_TRANSLUCENT);
+        rcpScreenFullWrite(gdl, sTexRareware, RARE_OFFSET_X + 130, RARE_OFFSET_Y + 208, 0, 0, (u8)(255.0f * A), SCREEN_WRITE_TRANSLUCENT);
     }
 }
