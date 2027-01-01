@@ -5,7 +5,6 @@ import os
 from pathlib import Path
 import struct
 from typing import Any, TextIO, TypedDict
-import pylibyaml
 import yaml
 
 from .objects import ObjSeqObjInfo

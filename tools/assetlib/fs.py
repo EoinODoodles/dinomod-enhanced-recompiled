@@ -1,5 +1,5 @@
 from enum import Enum
-from io import BufferedReader, BytesIO
+from io import BufferedReader
 import os
 import struct
 
