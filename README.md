@@ -1,19 +1,24 @@
 # Dinomod Enhanced
 
-Enhancements and fixes for the December 2000 prototype of Dinosaur Planet.
+Dinomod Enhanced provides an extensive set of fan-made patches with the goal of making the December 2000 prototype of Dinosaur Planet playable from start to finish while fixing up the game along the way.
 
-This mod ports over (and expands on) the fan-made community ROM patch of the same name. The patches are developed by multiple contributors and fix a large number of the prototype's bugs and progression blockers, allowing much more of the game to be explored and even completed!
+**All patches included were created for fun, for free, with a strict no-AI policy.**
 
-All edits included were created for fun, for free, with a strict no-AI policy.
+## History
+Since Dinosaur Planet is an unfinished game it is unfortunately very buggy and not very playable out of the box. Without patches, you can only play up to act one of Cape Claw at the start of the game before you start encountering unavoidable crashes and progression blockers. Despite the game breaking so early in the story, the ROM actually contains the majority of the game!
+
+Ever since the prototype ROM was released back in 2021, various members of the community have made efforts to resolve these issues and bring the game back to life. These patches have gone by a few different names over the years but Dinomod Enhanced is the current continuation of this work.
+
+## Custom Assets
+This mod includes custom fan-made assets to fill in some areas of the game that are missing. While these additions do take some creative liberties, it is a priority to try and replicate what Rare could have ended up with to the best of our knowledge.
+
+------
+
+**Contributors:** Banjeoin, jeebs2kx, LaminGaming, MusicalProgrammer, rustyspottedcat, Shinx121, nuggs
 
 For more information about Dinomod Enhanced, visit:
 - [www.dinosaurpla.net (the Dinosaur Planet Fansite)](http://www.dinosaurpla.net/)
 - [The Dinosaur Planet Community Discord](https://discord.gg/yPDYXzYFb4)
-
-### Status
-The recomp mod features nearly full parity with the latest ROM patch release. All patches relating to progression have been fully ported. A table of the remaining DLL edits [can be viewed here](https://wiki.dinosaurpla.net/wiki/Dinomod_Enhanced/Differences/DLLs).
-
-This mod also includes many new bug fixes and enhancements not currently found in the ROM patch. The goal is to eventually keep the two projects in sync.
 
 ## Building
 
